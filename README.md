@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/tejjpandeyy/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
 ## String Matching
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
 | [1929-concatenation-of-array](https://github.com/tejjpandeyy/Leetcode/tree/master/1929-concatenation-of-array) |
