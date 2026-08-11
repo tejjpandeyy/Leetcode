@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/tejjpandeyy/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [1929-concatenation-of-array](https://github.com/tejjpandeyy/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -132,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/tejjpandeyy/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
