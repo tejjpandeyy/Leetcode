@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/tejjpandeyy/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
 | [1929-concatenation-of-array](https://github.com/tejjpandeyy/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
