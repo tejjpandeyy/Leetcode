@@ -115,11 +115,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/tejjpandeyy/Leetcode/tree/master/0075-sort-colors) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/tejjpandeyy/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
+| [0075-sort-colors](https://github.com/tejjpandeyy/Leetcode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
@@ -143,10 +145,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/tejjpandeyy/Leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tejjpandeyy/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tejjpandeyy/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
