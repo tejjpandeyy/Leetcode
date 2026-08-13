@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0520-detect-capital](https://github.com/tejjpandeyy/Leetcode/tree/master/0520-detect-capital) |
 | [0572-subtree-of-another-tree](https://github.com/tejjpandeyy/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
 |  |
