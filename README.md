@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/tejjpandeyy/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/tejjpandeyy/Leetcode/tree/master/0520-detect-capital) |
 | [0572-subtree-of-another-tree](https://github.com/tejjpandeyy/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/tejjpandeyy/Leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/tejjpandeyy/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/tejjpandeyy/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -166,4 +168,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/tejjpandeyy/Leetcode/tree/master/0238-product-of-array-except-self) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/tejjpandeyy/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/tejjpandeyy/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
