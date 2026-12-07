@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/tejjpandeyy/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/tejjpandeyy/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/tejjpandeyy/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/tejjpandeyy/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tejjpandeyy/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/tejjpandeyy/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/tejjpandeyy/Leetcode/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/tejjpandeyy/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1929-concatenation-of-array](https://github.com/tejjpandeyy/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/tejjpandeyy/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/tejjpandeyy/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Queue
 |  |
 | ------- |
